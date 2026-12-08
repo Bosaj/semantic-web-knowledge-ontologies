@@ -29,6 +29,8 @@
 <!-- Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Divider" width="100%" />
 
+**Live showcase:** <https://bosaj.github.io/semantic-web-knowledge-ontologies/> (README and notebooks rendered on GitHub Pages)
+
 ## 📖 Overview
 
 **ENIAD Semantic Web & Knowledge Ontologies** is an official engineering laboratory suite developed within the **State Engineering Degree in Artificial Intelligence & Digital Systems** at the **École Nationale d'Intelligence Artificielle et du Digital (ENIAD)**, Mohammed First University, Berkane, Morocco.
